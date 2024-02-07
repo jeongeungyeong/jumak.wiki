@@ -272,8 +272,8 @@ $('.btn_add_order').on('click', function (){
 </details>
 
 ## 📷 View
-![슬라이드0021](https://github.com/jeongeungyeong/jumak/assets/150095257/cb496304-8579-4bba-937d-3cd8cbcf5a1e)
-![슬라이드0022](https://github.com/jeongeungyeong/jumak/assets/150095257/64086207-af90-449a-8834-b6f608349a06)
-![슬라이드0023](https://github.com/jeongeungyeong/jumak/assets/150095257/453aca00-5ea4-4334-8e97-6049542849be)
+![슬라이드0021](https://github.com/jeongeungyeong/jumak/assets/150095257/4a169e55-14bf-4529-82c3-0e4c75c226db)
+![슬라이드0022](https://github.com/jeongeungyeong/jumak/assets/150095257/4df9f6f4-520d-4bed-8a88-f71c7bce8672)
+
 
 
